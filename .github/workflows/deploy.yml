@@ -21,7 +21,7 @@ jobs:
       - name: Unpack site
         run: |
           mkdir -p site
-          unzip -q site.zip -d site
+          unzip -q *.zip -d site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
