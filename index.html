@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12100C">
+<title data-shop="title"></title>
+<meta name="description" content="حجز موعد في الحلاقة أونلاين: اختار الحلاق والخدمة والميعاد في أقل من دقيقة.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/alexandria-var-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- icon set: one weight, 1.5 stroke -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.4 7.6 20 19M8.4 16.4 20 5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3.5v3M16 3.5v3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 3.5h3l1.4 3.6-2 1.5a12 12 0 0 0 6.3 6.3l1.5-2 3.6 1.4v3c0 1.2-1 2.2-2.2 2.1C10.6 18.7 5.3 13.4 4.1 5.7 4 4.5 5 3.5 6.2 3.5Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.5A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.9 8.4c.4-.1.8 0 1 .4l.7 1.3c.1.3 0 .6-.2.8l-.5.4c.5 1 1.3 1.8 2.3 2.3l.4-.5c.2-.2.5-.3.8-.2l1.3.7c.4.2.5.6.4 1-.2.6-.8 1-1.5 1-2.6-.2-5.1-2.7-5.3-5.3 0-.7.4-1.3 1-1.5Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8 5 12l4 4M15 8l4 4-4 4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5.5 13.5H11l-1 7.5 8-11H12l1-7Z"/></symbol>
+  </defs>
+</svg>
+
+<a href="#booking" class="sr-only">انتقل إلى الحجز</a>
+
+<header class="header" id="header">
+  <div class="shell header__in">
+    <a class="brand" href="#top" aria-label="الرئيسية">
+      <span class="brand__mark" data-shop="name"></span>
+      <span class="brand__dot" aria-hidden="true"></span>
+    </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#services">الخدمات</a>
+      <a href="#work">أعمالنا</a>
+      <a href="team.html">الفريق</a>
+      <a href="#visit">الفرع</a>
+    </nav>
+    <a class="btn btn--gold" href="#booking">احجز ميعاد</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 01 · hero -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="assets/photos/hero.jpg" alt="داخل الحلاقة: كراسي جلد، خشب داكن وإضاءة دافية" fetchpriority="high" width="1000" height="1250">
+    </div>
+    <div class="shell hero__in">
+      <div class="hero__eyebrow">
+        <span class="label label--plain">حلاقة رجالي · من 2014</span>
+      </div>
+      <h1 class="hero__title display">
+        الشكل اللي
+        <em>بيتكلّم عنك</em>
+      </h1>
+      <p class="hero__sub">
+        حلاقة شعر ودقن، على مهلك، وفي مكان هادي. احجز من هنا وادخل على طول من غير ما تستنى دور.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--gold" href="#booking">احجز ميعادك <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--onDark" href="#services">شوف الأسعار</a>
+      </div>
+      <div class="hero__meta">
+        <span><svg><use href="#i-clock"/></svg> <span data-shop="todayHours"></span></span>
+        <span><svg><use href="#i-pin"/></svg> <span data-shop="area"></span></span>
+        <span><svg><use href="#i-bolt"/></svg> حجز في 40 ثانية</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- stat row -->
+  <section class="stats" aria-label="أرقام سريعة">
+    <div class="shell">
+      <div class="stats__in">
+        <div class="stats__cell reveal">
+          <div class="stats__n" data-count="8">0</div>
+          <div class="stats__k">حلاقين</div>
+        </div>
+        <div class="stats__cell reveal" style="--d:80ms">
+          <div class="stats__n" data-count="5">0</div>
+          <div class="stats__k">خدمات</div>
+        </div>
+        <div class="stats__cell reveal" style="--d:160ms">
+          <div class="stats__n" data-count="7">0</div>
+          <div class="stats__k">أيام في الأسبوع</div>
+        </div>
+        <div class="stats__cell reveal" style="--d:240ms">
+          <div class="stats__n" data-count="40">0</div>
+          <div class="stats__k">متوسط الحجز</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section class="section about" id="about">
+    <div class="shell about__grid">
+      <div style="display:grid;gap:var(--s3)">
+        <span class="num" style="color:rgba(251,250,247,.5)">00 — المحل</span>
+        <h2 class="about__title">مش مجرد <em>حلاقة</em>،<br>ده مكان بتقعد فيه مرتاح.</h2>
+        <div class="about__body">
+          <p>بدأنا سنة 2014 بكرسي واحد ومراية واحدة. دلوقتي بقينا تمانية حلاقين، كل واحد ليه طريقه، وكلهم متفقين على حاجة واحدة: الحلاقة مش مجرد تقصير شعر.</p>
+          <p>بنشتغل بمقص وماكينة وموس، وبناخد وقتنا مع كل واحد. وبنقولك السعر قبل ما تقعد على الكرسي، ومحدش بيتحلق وهو مش مرتاح.</p>
+        </div>
+        <div class="about__facts">
+          <div class="about__fact"><b>8</b><span>حلاقين</span></div>
+          <div class="about__fact"><b>12</b><span>سنة شغل</span></div>
+          <div class="about__fact"><b>5</b><span>خدمات</span></div>
+          <div class="about__fact"><b>40</b><span>ثانية للحجز</span></div>
+        </div>
+      </div>
+      <div class="about__media reveal">
+        <figure><img src="assets/photos/hero.jpg" alt="داخل المحل — صورة تجريبية للعرض" loading="lazy" width="1000" height="1250"></figure>
+        <figure><img src="assets/photos/work-4.jpg" alt="أدوات الحلاقة على الرخام — صورة تجريبية" loading="lazy" width="1000" height="1250"></figure>
+        <figure><img src="assets/photos/work-5.jpg" alt="فوط سخنة — صورة تجريبية" loading="lazy" width="1000" height="1250"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · services: printed price list -->
+  <section class="section" id="services">
+    <div class="shell">
+      <div class="section-head section-head--row" style="margin-bottom:var(--s5)">
+        <div class="reveal" style="display:grid;gap:var(--s2)">
+          <span class="num">01 — الخدمات</span>
+          <h2 class="h2 rule-top">الأسعار واضحة،<br>من غير مفاجآت.</h2>
+        </div>
+        <p class="lead reveal" style="--d:100ms;max-width:38ch">
+          كل خدمة مكتوب جنبها وقتها وسعرها، واللي بتشوفه هو اللي بتدفعه.
+        </p>
+      </div>
+      <div class="services" id="svcList"><!-- js --></div>
+    </div>
+  </section>
+
+  <!-- 03 · before / after -->
+  <section class="ba" id="work">
+    <div class="shell ba__grid">
+      <div class="ba__head">
+        <span class="num" style="color:rgba(247,242,231,.5)">02 — الفرق</span>
+        <h2 class="h2" style="margin-top:var(--s2)">قبل، وبعد<br>نفس الشخص.</h2>
+        <p class="lead" style="color:rgba(247,242,231,.7);margin-top:var(--s2)">
+          حط إيدك على الصورة واسحب. نفس الإضاءة ونفس الزاوية، والفرق في الشغل.
+        </p>
+        <a class="link-arrow" href="#booking" style="color:var(--gold-hi);border-color:var(--line-dark);margin-top:var(--s3);align-self:start">
+          احجز دورك <svg><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+      <div>
+        <figure class="ba__frame" id="baFrame" role="slider" tabindex="0"
+                aria-label="مقارنة قبل وبعد الحلاقة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <img src="assets/photos/before.jpg" alt="قبل: شعر ودقن طويلة" width="1000" height="1250">
+          <img class="ba__after" src="assets/photos/after2.jpg" alt="بعد: فيد نظيف ودقن مرسومة" width="1000" height="1250">
+          <span class="ba__tag ba__tag--before">قبل</span>
+          <span class="ba__tag ba__tag--after">بعد</span>
+          <div class="ba__handle"><span class="ba__knob"><svg><use href="#i-drag"/></svg></span></div>
+        </figure>
+        <p class="ba__hint">اسحب يمين وشمال</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · team scroller -->
+  <section class="section" id="team">
+    <div class="shell">
+      <div class="section-head section-head--row reveal" style="margin-bottom:var(--s3)">
+        <div style="display:grid;gap:var(--s2)">
+          <span class="num">03 — الفريق</span>
+          <h2 class="h2 rule-top">تمانية حلاقين،<br>كل واحد بيمشيته.</h2>
+        </div>
+        <span class="scroll-hint"><span class="scroll-hint__line"></span> اسحب لتشوف الكل</span>
+      </div>
+    </div>
+    <div class="shell" style="padding-inline:0">
+      <div class="scroller" id="teamList" style="padding-inline:var(--pad)"><!-- js --></div>
+    </div>
+  </section>
+
+  <!-- 05 · gallery mosaic -->
+  <section class="section section--tight" style="border-top:1px solid var(--line)">
+    <div class="shell">
+      <div class="section-head reveal" style="margin-bottom:var(--s4)">
+        <span class="num">04 — من داخل المحل</span>
+        <h2 class="h2 rule-top">الشغل في التفاصيل.</h2>
+      </div>
+      <div class="mosaic">
+        <figure class="m-tall reveal">
+          <img src="assets/photos/work-1.jpg" alt="فيد ناعم من ورا" loading="lazy" width="1000" height="1250">
+          <figcaption>فيد</figcaption>
+        </figure>
+        <figure class="m-sq reveal" style="--d:80ms">
+          <img src="assets/photos/work-2.jpg" alt="رسمة الدقن بالموس" loading="lazy" width="1000" height="1250">
+          <figcaption>دقن</figcaption>
+        </figure>
+        <figure class="m-sq reveal" style="--d:160ms">
+          <img src="assets/photos/work-4.jpg" alt="أدوات الحلاقة على رخام" loading="lazy" width="1000" height="1250">
+          <figcaption>عدة العمل</figcaption>
+        </figure>
+        <figure class="m-wide reveal" style="--d:240ms">
+          <img src="assets/photos/work-5.jpg" alt="فوط سخنة على صينية نحاس" loading="lazy" width="1000" height="1250">
+          <figcaption>فوط سخنة</figcaption>
+        </figure>
+        <figure class="m-sq m-last reveal" style="--d:320ms">
+          <img src="assets/photos/hero.jpg" alt="زاوية من المحل" loading="lazy" width="1000" height="1250">
+          <figcaption>المحل</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- team band -->
+  <section class="team-band">
+    <img src="assets/photos/bb-team.jpg" alt="صورة الفريق كامل داخل المحل — صورة تجريبية للعرض" loading="lazy" width="1672" height="941">
+    <div class="team-band__cap shell">
+      <div>
+        <span class="label">الفريق</span>
+        <h2 class="h2" style="margin-top:var(--s2);color:var(--cream)">تمانية حلاقين<br>تحت سقف واحد.</h2>
+      </div>
+      <a class="btn btn--gold" href="team.html">شوف الفريق كله <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 06 · booking -->
+  <section class="section booking" id="booking">
+    <div class="shell">
+      <div class="section-head reveal" style="margin-bottom:var(--s5)">
+        <span class="num">05 — الحجز</span>
+        <h2 class="h2 rule-top">اختار ميعادك.</h2>
+        <p class="lead">أربع خطوات صغيرة. مفيش تسجيل ومفيش دفع أونلاين، بتدفع في المحل.</p>
+      </div>
+
+      <div class="book">
+        <div>
+          <ol class="steps" id="steps" aria-label="خطوات الحجز">
+            <li class="step is-active" data-step="1"><span class="step__n">1</span> الحلاق</li>
+            <span class="step__dash"></span>
+            <li class="step" data-step="2"><span class="step__n">2</span> الخدمة</li>
+            <span class="step__dash"></span>
+            <li class="step" data-step="3"><span class="step__n">3</span> الميعاد</li>
+            <span class="step__dash"></span>
+            <li class="step" data-step="4"><span class="step__n">4</span> التأكيد</li>
+          </ol>
+
+          <!-- step 1 -->
+          <div class="panel" data-panel="1">
+            <div class="panel__head">
+              <h3 class="panel__title">مين تحب يحلقلك؟</h3>
+              <p class="body-muted" style="font-size:var(--t-sm)">اختار حلاق، أو سيبها وأول واحد فاضي هيستقبلك.</p>
+            </div>
+            <div class="picks" id="barberPicks"><!-- js --></div>
+          </div>
+
+          <!-- step 2 -->
+          <div class="panel" data-panel="2" hidden>
+            <div class="panel__head">
+              <h3 class="panel__title">هتعمل إيه النهاردة؟</h3>
+              <p class="body-muted" style="font-size:var(--t-sm)">السعر والوقت مكتوبين قبل ما تختار.</p>
+            </div>
+            <div class="svc-picks" id="svcPicks"><!-- js --></div>
+          </div>
+
+          <!-- step 3 -->
+          <div class="panel" data-panel="3" hidden>
+            <div class="panel__head">
+              <h3 class="panel__title">اختار اليوم والساعة</h3>
+              <p class="body-muted" style="font-size:var(--t-sm)">المواعيد المشطوبة محجوزة خلاص.</p>
+            </div>
+            <div class="days" id="days" role="group" aria-label="الأيام المتاحة"><!-- js --></div>
+            <div class="slots" id="slots" role="group" aria-label="المواعيد المتاحة"><!-- js --></div>
+          </div>
+
+          <!-- step 4 -->
+          <div class="panel" data-panel="4" hidden>
+            <div class="panel__head" style="text-align:center">
+              <h3 class="panel__title">الميعاد اتأكد</h3>
+              <p class="body-muted" style="font-size:var(--t-sm)">خد الكود ده معاك وقوله للحلاق لما تدخل.</p>
+            </div>
+            <div class="receipt" id="receipt"><!-- js --></div>
+          </div>
+
+          <div style="display:flex;gap:var(--s2);margin-top:var(--s3);flex-wrap:wrap">
+            <button class="btn btn--ghost" id="backBtn" type="button" hidden>رجوع</button>
+          </div>
+        </div>
+
+        <aside class="book__side">
+          <div class="summary" id="summary">
+            <div class="summary__t">ملخّص الحجز</div>
+            <div class="summary__rows">
+              <div class="srow"><span class="srow__k">الحلاق</span><span class="srow__v is-empty" data-sum="barber">—</span></div>
+              <div class="srow"><span class="srow__k">الخدمة</span><span class="srow__v is-empty" data-sum="service">—</span></div>
+              <div class="srow"><span class="srow__k">الميعاد</span><span class="srow__v is-empty" data-sum="when">—</span></div>
+              <div class="srow"><span class="srow__k">المدة</span><span class="srow__v is-empty" data-sum="dur">—</span></div>
+            </div>
+            <div class="summary__total">
+              <span class="srow__k">الإجمالي</span>
+              <b data-sum="total">—</b>
+            </div>
+            <div class="book__cta">
+              <button class="btn btn--gold btn--block" id="nextBtn" type="button" disabled>التالي</button>
+              <p class="body-muted" style="font-size:var(--t-xs);text-align:center;line-height:1.6">
+                بتدفع في المحل · تلغي مجانًا قبل الميعاد بساعتين
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · visit -->
+  <section class="section" id="visit" style="border-top:1px solid var(--line)">
+    <div class="shell visit">
+      <div class="visit__map reveal">
+        <img src="assets/map.svg" alt="خريطة توضيحية لموقع الفرع" loading="lazy">
+        <div class="visit__pin"><span data-shop="area"></span></div>
+      </div>
+      <div class="info reveal" style="--d:100ms">
+        <div style="display:grid;gap:var(--s2)">
+          <span class="num">06 — الفرع</span>
+          <h2 class="h2 rule-top">تعالى زي ما إنت.</h2>
+        </div>
+        <div class="info__row">
+          <span class="info__k">العنوان</span>
+          <span class="info__v" data-shop="address"></span>
+        </div>
+        <div class="info__row">
+          <span class="info__k">المواعيد</span>
+          <ul class="hours" id="hoursList"><!-- js --></ul>
+        </div>
+        <div class="info__row">
+          <span class="info__k">التواصل</span>
+          <span class="info__v"><a href="#" data-shop="telLink" dir="ltr"><span data-shop="phone"></span></a></span>
+        </div>
+        <a class="btn btn--dark" href="#booking" style="justify-self:start">احجز قبل ما تيجي</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand" data-shop="name"></div>
+        <p class="footer__tag">حلاقة شعر ودقن، وميعاد مضمون. <span data-shop="area"></span>.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>الموقع</h4>
+          <ul>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#work">أعمالنا</a></li>
+            <li><a href="team.html">الفريق</a></li>
+            <li><a href="#booking">احجز</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>الفرع</h4>
+          <ul>
+            <li data-shop="address"></li>
+            <li><a href="#" data-shop="telLink" dir="ltr"><span data-shop="phone"></span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>المواعيد</h4>
+          <ul>
+            <li>السبت – الخميس · 10ص – 11م</li>
+            <li>الجمعة · 2م – 11م</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> <span data-shop="name"></span> — كل الحقوق محفوظة</span>
+      <span>نسخة تجريبية للعرض · البيانات والأسعار للتوضيح</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-sum" id="stickySum">
+  <div>
+    <div class="sticky-sum__t" id="stickyTitle">ملخّص الحجز</div>
+    <div class="sticky-sum__v" id="stickyValue">—</div>
+  </div>
+  <button class="btn btn--gold" id="stickyBtn" type="button">التالي</button>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
