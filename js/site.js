@@ -218,7 +218,7 @@
         <div class="svc__main">
           <h3 class="svc__name"><span class="svc__i">0${i + 1}</span>${p.name}<span class="pkg__tag">توفير ${p.save} ${cur}</span></h3>
           <p class="svc__desc">${p.desc}</p>
-          <div class="svc__meta"><svg><use href="#i-clock"/></svg> ${p.duration} دقيقة <span class="pkg__was">بدل ${p.was} ${cur}</span></div>
+          <div class="svc__meta"><svg><use href="#i-clock"/></svg> ${p.duration} دقيقة <span class="pkg__was">بدل <s>${p.was}</s> ${cur}</span></div>
         </div>
         <div class="svc__side">
           <div class="svc__price">${p.price}<small>${cur}</small></div>

@@ -687,3 +687,19 @@ p,li,.lead,.body-muted,dd,dt{word-spacing:.06em}
 }
 .svc-pick--pkg{background:var(--gold-dim)}
 .svc-pick--pkg .svc-pick__p{color:var(--gold)}
+
+/* ---------- price + unit hardening ----------
+   The unit must sit on the same line as the number, baseline aligned, and
+   never wrap or drop. The struck old price gets its own space so it can't
+   touch the duration, and only the digits carry the line. */
+.svc__price{display:flex;align-items:baseline;justify-content:flex-end;gap:5px;white-space:nowrap;padding-inline:1px}
+.svc__price small{
+  flex:0 0 auto;font-size:.56em;font-weight:600;line-height:1;letter-spacing:0;word-spacing:0;
+  color:rgba(18,16,12,.55);margin:0;white-space:nowrap;unicode-bidi:isolate;
+}
+.svc-pick__p,.summary__total b,.srow__v{white-space:nowrap}
+.svc--pkg .svc__main{gap:10px}
+.svc--pkg .svc__meta{flex-wrap:wrap;column-gap:18px;row-gap:6px;line-height:1.9;align-items:baseline}
+.svc--pkg .pkg__tag{margin-inline-start:8px}
+.pkg__was{color:var(--muted);white-space:nowrap;padding-inline:2px;text-decoration:none}
+.pkg__was s{text-decoration:line-through;text-decoration-thickness:1px;padding-inline:1px}
