@@ -29,10 +29,20 @@ const SHOP = {
 
 const SERVICES = [
   { id: "hair",    name: "حلاقة شعر",     desc: "قص وتظبيط بالمقص والماكينة، وغسيل بعدها.", duration: 30, price: 120 },
-  { id: "beard",   name: "حلاقة لحية",    desc: "تحديد وترتيب، فوطة سخنة، وزيوت بعد الحلاقة.", duration: 20, price: 80 },
-  { id: "both",    name: "شعر + لحية",    desc: "الشعر والدقن مع بعض، بسعر أقل من إنك تعملهم لوحدهم.", duration: 45, price: 180, featured: true },
+  { id: "beard",   name: "حلاقة دقن",     desc: "تحديد وترتيب، فوطة سخنة، وزيوت بعد الحلاقة.", duration: 20, price: 80 },
+  { id: "both",    name: "شعر + دقن",     desc: "الشعر والدقن مع بعض، بسعر أقل من إنك تعملهم لوحدهم.", duration: 45, price: 180, featured: true },
   { id: "kids",    name: "حلاقة أطفال",   desc: "بهدوء ومن غير دوشة، وهدية صغيرة في الآخر.", duration: 25, price: 90 },
   { id: "skincare",name: "تنظيف بشرة",    desc: "تنظيف عميق، ماسك، وترطيب للبشرة.", duration: 35, price: 150 }
+];
+
+/* باكدجات: كل باقة سعرها أقل من مجموع خدماتها */
+const PACKAGES = [
+  { id: "pkg-beard-skin", name: "باقة الدقن والبشرة", desc: "حلاقة دقن وتنظيف بشرة في نفس القعدة.", services: ["beard", "skincare"],
+    duration: 55, price: 200, was: 230, save: 30 },
+  { id: "pkg-hair-skin",  name: "باقة الشعر والبشرة", desc: "حلاقة شعر وتنظيف بشرة، من غير ما تحجز مرتين.", services: ["hair", "skincare"],
+    duration: 65, price: 235, was: 270, save: 35 },
+  { id: "pkg-occasion",   name: "باقة المناسبة", desc: "شعر ودقن وبشرة، لليلة كبيرة أو يوم مهم.", services: ["hair", "beard", "skincare"],
+    duration: 85, price: 290, was: 350, save: 60, featured: true }
 ];
 
 /* صور العمل للعرض — صور تجريبية مولّدة، تتشال أول ما توصل صور المحل الحقيقية */

@@ -670,3 +670,20 @@ p,li,.lead,.body-muted,dd,dt{word-spacing:.06em}
 /* Arabic descenders/ascenders were clipped by line-height:1 on display numbers and names */
 .stats__n,.svc__price,.about__fact b,.profile-hero__name,.day__d,.summary__total b,.footer__brand,.receipt__code{line-height:1.28;padding-block-end:.06em}
 .hero__title em{display:block;padding-block-end:.04em}
+
+
+/* ---------- packages ---------- */
+.section--packages{background:var(--cream-2)}
+.svc--pkg{background:linear-gradient(180deg,var(--gold-dim),transparent 65%)}
+.svc--pkg .svc__name{align-items:center;flex-wrap:wrap}
+.pkg__tag{
+  font-size:11px;font-weight:700;color:var(--gold);letter-spacing:0;
+  border:1px solid var(--gold-dim);border-radius:999px;padding:2px 9px;margin-inline-start:4px;
+}
+.pkg__was{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+.svc-picks__label{
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+  padding-block:12px 6px;border-bottom:1px solid var(--line);background:var(--cream-2);
+}
+.svc-pick--pkg{background:var(--gold-dim)}
+.svc-pick--pkg .svc-pick__p{color:var(--gold)}

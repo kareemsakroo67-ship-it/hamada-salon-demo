@@ -82,6 +82,8 @@
     nums.forEach(n => io.observe(n));
   }
 
+  const findItem = id => SERVICES.concat(PACKAGES).find(s => s.id === id);
+
   /* ---------- 5. services list ---------- */
   function renderServices() {
     const host = $("#svcList");
@@ -99,8 +101,9 @@
         </div>
       </article>`).join("");
 
-    $$("[data-book]").forEach(b => b.addEventListener("click", () => {
-      state.service = SERVICES.find(s => s.id === b.dataset.book);
+    $$("#svcList [data-book]").forEach(b => b.addEventListener("click", () => {
+      state.service = findItem(b.dataset.book);
+      renderSvcPicks();
       renderSummary();
       flyToSummary(b, state.service.name);
       goTo(2);
@@ -207,16 +210,49 @@
     }));
   }
 
+  function renderPackages() {
+    const host = $("#pkgList");
+    if (!host) return;
+    host.innerHTML = PACKAGES.map((p, i) => `
+      <article class="svc svc--pkg reveal" style="--d:${i * 60}ms" data-pkg="${p.id}">
+        <div class="svc__main">
+          <h3 class="svc__name"><span class="svc__i">0${i + 1}</span>${p.name}<span class="pkg__tag">توفير ${p.save} ${cur}</span></h3>
+          <p class="svc__desc">${p.desc}</p>
+          <div class="svc__meta"><svg><use href="#i-clock"/></svg> ${p.duration} دقيقة <span class="pkg__was">بدل ${p.was} ${cur}</span></div>
+        </div>
+        <div class="svc__side">
+          <div class="svc__price">${p.price}<small>${cur}</small></div>
+          <button class="svc__pick" type="button" data-book="${p.id}">احجز الباقة</button>
+        </div>
+      </article>`).join("");
+
+    $$("#pkgList [data-book]").forEach(b => b.addEventListener("click", () => {
+      state.service = findItem(b.dataset.book);
+      renderSvcPicks();
+      renderSummary();
+      flyToSummary(b, state.service.name);
+      goTo(2);
+      $("#booking").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    }));
+  }
+
   function renderSvcPicks() {
     const host = $("#svcPicks");
     if (!host) return;
-    host.innerHTML = SERVICES.map(s => `
+    const one = SERVICES.map(s => `
       <button class="svc-pick" type="button" data-svcpick="${s.id}" aria-pressed="${state.service && state.service.id === s.id}">
         <span class="svc-pick__n">${s.name} <span class="body-muted" style="font-size:var(--t-xs)">· ${s.duration} د</span></span>
         <span class="svc-pick__p">${s.price} ${cur}</span>
       </button>`).join("");
+    const pkgs = PACKAGES.map(p => `
+      <button class="svc-pick svc-pick--pkg" type="button" data-svcpick="${p.id}" aria-pressed="${state.service && state.service.id === p.id}">
+        <span class="svc-pick__n">${p.name} <span class="body-muted" style="font-size:var(--t-xs)">· ${p.duration} د · توفير ${p.save}</span></span>
+        <span class="svc-pick__p">${p.price} ${cur}</span>
+      </button>`).join("");
+    host.innerHTML = `<div class="svc-picks__label">خدمة واحدة</div>` + one +
+      `<div class="svc-picks__label">باكدجات · بتوفر لو خدتهم مع بعض</div>` + pkgs;
     $$("[data-svcpick]").forEach(el => el.addEventListener("click", () => {
-      state.service = SERVICES.find(s => s.id === el.dataset.svcpick);
+      state.service = findItem(el.dataset.svcpick);
       renderSvcPicks();
       renderSummary();
       flyToSummary(el, state.service.name);
@@ -447,6 +483,7 @@
   hydrate();
   header();
   renderServices();
+  renderPackages();
   renderTeam();
   renderHours();
   renderBarberPicks();
